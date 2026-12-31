@@ -1,4 +1,4 @@
-# 🗂️ Amazon 🛍️📦
+# 🗂️ Amazon 📦
 
 An Amazon-inspired front-end clone built with HTML, CSS, and JavaScript. Includes key UI components and a set of automated tests using Jasmine.
 
